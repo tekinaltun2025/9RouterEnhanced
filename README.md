@@ -131,6 +131,12 @@ This tool is developed for the 9Router community. Pull requests and issues are w
 
 ---
 
+## ⭐ Support the project
+
+If this project saved you time, a **star** helps other people find it. It takes one click, and it is the clearest signal I get that this is worth maintaining.
+
+[![GitHub stars](https://img.shields.io/github/stars/tekinaltun2025/9RouterEnhanced?style=social)](https://github.com/tekinaltun2025/9RouterEnhanced/stargazers)
+
 ## 📄 License
 
 MIT License
